@@ -46,16 +46,8 @@ Port-ZiLLA is an enterprise-grade port scanner and vulnerability assessment tool
 - **Multiple export formats**: JSON, CSV, HTML, PDF, XML
 - **Docker containerization**
 
-## 🆕 Getting Help
+# 🆕 Getting Help
 
 - **GitHub Issues**: [FJ-cyberzilla/Port-ZiLLA](https://github.com/FJ-cyberzilla/Port-ZiLLA)
 - **Email Support**: cyberzilla.systems@gmail.com
-- **Security Issues**: Please email instead of creating public issues
-
----
-
-<div align="center">
-
-**Port-ZiLLA Enterprise** - *Professional Security Assessment*
-
-</div>
+- **Security Issues**: Please email instead of creating public issues.
