@@ -1,6 +1,3 @@
-## **Troubleshooting.md**
-
-```markdown
 # Troubleshooting Guide
 
 ## Common Issues and Solutions
